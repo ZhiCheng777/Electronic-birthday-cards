@@ -1,0 +1,9 @@
+services:
+  birthday-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: birthday-web
+    ports:
+      - "5200:5200"
+    restart: unless-stopped
